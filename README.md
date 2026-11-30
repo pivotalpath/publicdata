@@ -112,7 +112,7 @@ Licensed under [Creative Commons Attribution-NonCommercial 4.0 International (CC
 — free to use, share, and adapt for non-commercial purposes, as long as you give
 appropriate credit to PivotalPath.
 
-Commercial use, including redistribution, resale, or incorporation into a paid
+Commercial use, including commercial redistribution, resale, or incorporation into a paid
 product or service, requires a license from PivotalPath. Contact
 inquiry@pivotalpath.com.
 
