@@ -1,5 +1,9 @@
 # PivotalPath Public Indices
 
+What's here: monthly returns, quarterly returns, calendar-year returns and statistics for PivotalPath's headline hedge fund indices, net of fees, in USD, from January 2000. Updated monthly. Free for non-commercial use with credit (CC BY-NC 4.0).
+
+Want every index? The full monthly history for every PivotalPath index, plus our research, is free with a member account at https://www.pivotalpath.com/hedge-fund-index/.
+
 > Institutional-quality hedge fund index returns — monthly, net of fees, free and machine-readable.
 
 [PivotalPath](https://www.pivotalpath.com) is a hedge fund research and
@@ -96,15 +100,14 @@ wide = returns.pivot(index="date", columns="id", values="mtd")
 
 ## How to cite
 
-> Source: PivotalPath. *PivotalPath [Index Name] Hedge Fund Index*, net of fees.
-> https://www.pivotalpath.com
+> Source: PivotalPath [Index name] Hedge Fund Index, net of fees, as of [Month Year].
+> https://github.com/pivotalpath/publicdata
 
-## The data is the tip of the iceberg
+## Want every index?
 
-Allocators use this same research to screen managers, run alpha/beta and
-cross-sectional analysis, and construct portfolios; managers use it to benchmark
-against anonymized peer distributions. See the full platform →
-[pivotalpath.com](https://www.pivotalpath.com).
+The full monthly history for every PivotalPath index, plus our research, is free with a
+[member account](https://www.pivotalpath.com/sign-up/) at
+https://www.pivotalpath.com/hedge-fund-index/.
 
 ## License
 
