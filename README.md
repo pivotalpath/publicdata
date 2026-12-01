@@ -10,7 +10,7 @@ Want every index? The full monthly history for every PivotalPath index, plus our
 due-diligence firm. Since 2013 we've built unbiased, institutionally-relevant
 data on the hedge fund industry on behalf of allocators and managers. This
 repository is the **public expression of that research**: monthly returns and
-statistics for nine headline hedge fund indices, free for non-commercial use with
+statistics for 11 headline hedge fund indices, free for non-commercial use with
 attribution ([CC BY-NC 4.0](LICENSE)).
 
 The indices track funds reporting **monthly performance, net of all fees, in
@@ -22,8 +22,8 @@ indices are rebalanced monthly.
 
 | File | What it is |
 | --- | --- |
-| [`index_catalog.csv`](index_catalog.csv) | The nine indices — id, display name, and a full description. |
-| [`index_return.csv`](index_return.csv) | Monthly returns of the nine indices, in long (tidy) format. |
+| [`index_catalog.csv`](index_catalog.csv) | The 11 indices — id, display name, and a full description. |
+| [`index_return.csv`](index_return.csv) | Monthly returns of the 11 indices, in long (tidy) format. |
 | [`index_statistics.csv`](index_statistics.csv) | Summary statistics per index, derived from `index_return.csv`. |
 | [`cy_returns.csv`](cy_returns.csv) | Calendar-year returns, one row per index-year, with the S&P 500 (`SP500TR`). |
 | [`quarterly_returns.csv`](quarterly_returns.csv) | Quarterly returns, one row per index-quarter, with the S&P 500 (`SP500TR`). |
@@ -52,13 +52,13 @@ indices are rebalanced monthly.
 
 > [!NOTE]
 > Returns are **decimals, not percentages**, and the data is in **long
-> format** (one row per index-month). History runs from **2000-01** for all nine
-> indices. Per-index coverage is in `index_statistics.csv` (`coverage_start`,
+> format** (one row per index-month). History runs from **2000-01**. Per-index
+> coverage is in `index_statistics.csv` (`coverage_start`,
 > `months`).
 
 ## Indices
 
-The nine indices published here (`public_ids` in `metadata.json`):
+The 11 indices published here (`public_ids` in `metadata.json`):
 
 | id | Index | Focus |
 | --- | --- | --- |
@@ -71,6 +71,8 @@ The nine indices published here (`public_ids` in `metadata.json`):
 | `iMFT` | PivotalPath Managed Futures | Trend-following / CTA across futures markets. |
 | `iMST` | PivotalPath Multi-Strategy | Funds combining multiple strategies across asset classes. |
 | `iVOL` | PivotalPath Volatility Trading | Volatility and tail-risk strategies. |
+| `iQNT` | PivotalPath Equity Quant | Quantitative, systematic equity long/short around the world. |
+| `iRVI` | PivotalPath RV | Relative value: equity market neutral, convertible bond arbitrage, fixed income relative value, multi-strategy and volatility trading. |
 
 ## Quick start
 
