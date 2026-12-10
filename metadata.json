@@ -2,7 +2,7 @@
   "tier": "public",
   "as_of": "2026-11",
   "coverage_start": "2000-01",
-  "updated_at": "2026-12-09T00:01:41-0500",
+  "updated_at": "2026-12-10T00:01:39-0500",
   "refresh_cadence": "daily",
   "reporting_lag": "Nothing is withheld: as_of is the latest month released. A file refreshed today can still carry an older as_of if the month has not been released yet.",
   "coverage_note": "History is published from 2000-01, the inception date on the PivotalPath factsheets. Per-index coverage is in index_statistics.csv (coverage_start, months).",
